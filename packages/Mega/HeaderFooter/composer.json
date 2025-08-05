@@ -1,0 +1,26 @@
+{
+    "name": "vendor_name/HeaderFooter",
+    "description": "description",
+    "minimum-stability": "stable",
+    "license": "proprietary",
+    "authors": [
+        {
+            "name": "codeinnovers-dell",
+            "email": "email@example.com"
+        }
+    ],
+    "require": {
+    },
+
+    "autoload": {
+        "psr-4": {
+            "Mega\\HeaderFooter\\" : "src"
+        }
+    },
+
+    "extra": {
+        "laravel" : {
+            "providers" : ["Mega\\HeaderFooter\\Providers\\HeaderFooterServiceProvider"]
+        }
+    }
+}
